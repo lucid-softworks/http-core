@@ -10,6 +10,7 @@ import {
 
 const handler: HttpHandler = (_request, context) =>
   new Response(context.requestId);
+const request = new Request("https://example.com");
 await handler(request, createHttpContext());
 ```
 
