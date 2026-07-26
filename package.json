@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/http-core",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Standards-based HTTP handlers, request contexts, methods, and header utilities.",
   "keywords": [
     "core",
